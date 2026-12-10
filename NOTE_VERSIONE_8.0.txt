@@ -1,0 +1,41 @@
+APICOLTURA DORTI 8.0 — RELEASE CANDIDATA PER COMPILAZIONE APK
+
+FUNZIONI PRINCIPALI
+- Gestionale gratuito, senza account, offline e con archivio locale SQLite / WebView.
+- 49 arnie iniziali, con possibilità di aggiungerne altre; apiari e codice identificativo ufficiale inseribile.
+- Gestione nuclei e nuclei in vendita; creazione di nuclei da un'arnia e storico della creazione.
+- QR interno per ogni arnia, salvataggio del singolo QR e stampa in foglio di tutti i QR.
+- Lettura QR con fotocamera Android tramite ZXing: dopo la scansione apre la visita rapida dell'arnia; la scansione non richiede Internet.
+- Visita rapida: data, regina/deposizione, telaini di covata, miele e polline, temperamento, spazio, segni di sciamatura, peso, osservazioni e prossimo controllo; pulsante Salva e scansiona prossima.
+- Le visite aggiornano, quando i campi sono compilati, i registri scorte/covata, pesate e controlli sciamatura; il prossimo controllo crea un promemoria locale.
+- Panoramica con visite arretrate rispetto alla soglia organizzativa di 6 giorni.
+- Regine, eventi regina, pesate, diario fotografico con collegamento facoltativo a una visita, fioriture, agenda, trattamenti, raccolti, lotti miele, magazzino, vendite e spese.
+- Modifica ed eliminazione delle registrazioni nei registri principali (visite, trattamenti, raccolti, magazzino, vendite e spese).
+- Storico spostamenti di apiario registrato quando si modifica l'apiario nella scheda arnia.
+- Statistiche filtrabili per anno/stagione, basate esclusivamente sui dati inseriti.
+- Esportazione e ripristino manuale del backup JSON e esportazione CSV.
+- Promemoria Android locali; su Android 13+ occorre concedere il permesso notifiche.
+
+PRECISAZIONI E LIMITI IMPORTANTI
+- Il QR è un identificativo interno nel formato apicoltura-dorti://arnia/<codice>; non sostituisce il codice BDA o altri identificativi ufficiali.
+- Il foglio QR viene stampato dal sistema di stampa Android; verificare margini e dimensioni con la stampante scelta.
+- Lo storico spostamenti registra le modifiche di apiario fatte dalla scheda arnia in questa versione; non è un tracciamento GPS automatico.
+- Lo storico nuclei conserva le operazioni di creazione e la provenienza registrata; non è ancora una genealogia biologica completa con ogni divisione, unione e passaggio nel tempo.
+- Le foto sono ridimensionate e salvate nei dati locali; molte foto possono occupare spazio. Il backup manuale può diventare voluminoso.
+- Il backup è manuale: esportare regolarmente il JSON e conservarlo anche fuori dal telefono. Nessuna sincronizzazione cloud e nessun backup remoto automatico.
+- La sezione trattamenti è un promemoria gestionale e non sostituisce il registro ufficiale dei medicinali veterinari né gli obblighi normativi.
+- Nessun meteo automatico, GPS automatico, sincronizzazione cloud o account utente.
+- Nessuna cartella sanitaria veterinaria separata per singola arnia.
+- Il progetto non è un APK già compilato. La compilazione GitHub Actions produce un APK debug, non una release firmata per pubblicazione.
+
+PRIMA DI AGGIORNARE
+1. Aprire la versione installata e fare Backup e dati > Scarica backup JSON.
+2. Conservare il file JSON fuori dal telefono.
+3. Installare l'APK 8.0 generato da GitHub Actions.
+4. Se Android rifiuta l'aggiornamento per firma diversa, disinstallare la vecchia app SOLO dopo aver verificato il backup, installare la nuova e importare il JSON.
+
+BUILD
+Caricare tutto il contenuto dello ZIP nel repository GitHub (inclusa la cartella .github), quindi aprire Actions e avviare "Build Apicoltura Dorti 8.0 APK". Scaricare l'artefatto "Apicoltura-Dorti-8.0-debug-APK".
+
+VERIFICHE E COLLAUDO
+La sintassi JavaScript e la struttura ZIP sono state controllate. Non è stata eseguita una build Gradle completa né una prova su telefono fisico in questa sessione. Prima di distribuirla ad altri apicoltori, testare installazione/aggiornamento, permesso fotocamera, lettura QR, stampa QR, visite, notifiche, foto, backup e ripristino su un dispositivo Android reale.

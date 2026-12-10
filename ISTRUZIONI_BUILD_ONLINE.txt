@@ -1,0 +1,17 @@
+ISTRUZIONI - APICOLTURA DORTI
+
+COME COMPILARE L'APK CON GITHUB:
+
+1. Crea un nuovo repository GitHub.
+2. Premi Add file > Upload files.
+3. Estrai questo ZIP sul PC.
+4. Apri la cartella estratta e seleziona TUTTI i file e le cartelle al suo interno
+   (compresa la cartella nascosta .github). Non caricare la cartella contenitore.
+5. Trascina i file nella pagina GitHub e premi Commit changes.
+6. Apri la scheda Actions e seleziona "Build Apicoltura Dorti APK".
+7. Avvia il workflow (Run workflow).
+8. Quando diventa verde, apri l'esecuzione e scarica l'artifact
+   "Apicoltura-Dorti-debug-APK".
+9. Estrai lo ZIP scaricato: dentro trovi app-debug.apk.
+
+Prima di passare da un'app precedente a questa, esporta un backup JSON.

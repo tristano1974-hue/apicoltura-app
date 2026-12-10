@@ -1,0 +1,9 @@
+APICOLTURA DORTI 9.1 - MIGLIORAMENTI PROFESSIONALI
+
+1. Cronologia completa sulla scheda arnia (visite, trattamenti, sciamatura, pesate, regina, foto, sanità, spostamenti)
+2. Trattamenti collegabili alla singola arnia + giorni di sospensione e data fine sospensione
+3. Segnalazioni sanitarie minime (sintomo, gravità, arnia, chiusura)
+4. Backup guidato con stato ultimo backup e promemoria operativo
+5. Dashboard "Cosa fare oggi" con priorità operative
+
+Versione app: 9.1.0 (versionCode 11)

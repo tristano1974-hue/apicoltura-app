@@ -1,0 +1,16 @@
+APICOLTURA DORTI 9.0 - PROGETTO CORRETTO
+
+Questa confezione include le correzioni tecniche per la compilazione:
+- Workflow GitHub Actions con Android SDK
+- app/build.gradle completo (Java 17, packaging)
+- Richiesta permesso fotocamera per la scansione QR
+
+Funzioni QR già operative:
+1. Generazione QR univoco per ogni arnia
+2. Scansione con fotocamera
+3. Apertura immediata della scheda arnia
+4. Registrazione visita diretta dalla scansione
+5. Stampa etichette QR
+6. Funzionamento offline completo
+
+Versione app: 9.0.0 (versionCode 10)
